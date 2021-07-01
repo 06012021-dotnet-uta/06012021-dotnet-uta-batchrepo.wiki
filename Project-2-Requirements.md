@@ -53,7 +53,7 @@ You will need to create a project proposal and submit it to your trainer for app
 * List a minimum of 5 user stories.
 * List at least 3 stretch goals.
 * Create and display (paste in) a User Interaction Model along with a link if you've designed it elsewhere.
-** https://boxesandarrows.com/interaction-modeling/
+  * https://boxesandarrows.com/interaction-modeling/
 * Include a link to your Kanban Board (or equivalent).
 * Include a link to the repo containing your application in the Batch Org.
 * The database model must be at least as complicated as p1. (e.g. Number of tables, Entity-Relationship complexity) 
